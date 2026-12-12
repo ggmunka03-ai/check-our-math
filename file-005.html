@@ -13,6 +13,7 @@ h1{font-size:clamp(24px,6vw,36px);line-height:1.15;margin:.2em 0 .4em}h2{font-si
 .kepl{font:15px/1.5 'IBM Plex Mono',monospace;color:var(--feher);background:#0B1118;border-radius:8px;padding:8px 10px;margin-top:8px;overflow-x:auto;white-space:nowrap}
 .forras{font-size:14px;color:var(--halvany);margin-top:6px}.forras a{color:var(--borostyan)}
 .modell{border-style:dashed}.modell .id::after{content:"  · ASSUMPTION – change it";color:var(--borostyan)}
+html[lang=hu] .modell .id::after{content:"  · FELTÉTELEZÉS – írd át"}
 pre{background:#0B1118;border:1px solid var(--vonal);border-radius:10px;padding:14px;overflow-x:auto;font:14px/1.5 'IBM Plex Mono',monospace}
 button{font:700 15px system-ui;background:var(--sarga);color:var(--bg);border:0;border-radius:8px;padding:10px 14px;margin:6px 0}
 .lab{color:var(--halvany);font-size:14px;margin-top:40px;border-top:1px solid var(--vonal);padding-top:14px}
@@ -35,7 +36,7 @@ a.kartya{display:block;text-decoration:none;color:inherit;background:var(--karty
 <div class='lepes'><div class='fej'><span class='id'>F04</span><span><span class='szam'>4.184</span><span class='egyseg'>MJ/kg</span></span></div><div>TNT equivalent (NIST: 1 ton of TNT, energy equivalent = 4.184 GJ, i.e. 4.184 MJ per kg)</div>
 <div class='forras'>Source: <a href='https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9' rel='nofollow noopener'>NIST Guide to the SI (SP 811), Appendix B.9 – energy conversion factors</a></div></div>
 <div class='lepes'><div class='fej'><span class='id'>F05</span><span><span class='szam'>386.7</span><span class='egyseg'>kg TNT</span></span></div><div>tank energy as TNT</div>
-<div class='kepl'>F05 = F03 / F04<br>= 1,618 / 4.184</div>
+<div class='kepl'>F05 = F03 / F04<br>= 1618 / 4.184</div>
 <div class='forras'>Source: calculation</div></div>
 <div class='lepes'><div class='fej'><span class='id'>F06</span><span><span class='szam'>390</span><span class='egyseg'>kg TNT</span></span></div><div>rounded for the title</div>
 <div class='kepl'>F06 = round(F05, -1)<br>= round(386.7, -1)</div>
