@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>390 kg of TNT&#x27;s Energy in Your Tank. Its Air Can Burn Just 7 Drops. – Check our math</title><link rel='preconnect' href='https://fonts.googleapis.com'><link href='https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;700&display=swap' rel='stylesheet'><style>
+:root{--bg:#0B0F14;--kartya:#121A23;--vonal:#223040;--feher:#F2F4F7;--halvany:#8A97A8;--sarga:#FFE14D;--borostyan:#FFB020}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--feher);font:17px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:22px 16px 60px}
+h1,h2,.szam{font-family:'Archivo Black',system-ui,sans-serif;letter-spacing:.2px}
+h1{font-size:clamp(24px,6vw,36px);line-height:1.15;margin:.2em 0 .4em}h2{font-size:20px;margin:1.8em 0 .6em}
+.cimke{display:inline-block;color:var(--bg);background:var(--sarga);font:700 13px/1 'IBM Plex Mono',monospace;padding:6px 8px;border-radius:6px}
+.kerdes{color:var(--halvany);font-size:18px}.valasz{background:var(--kartya);border-left:5px solid var(--sarga);padding:14px 16px;border-radius:10px;font-size:18px}
+.lepes{background:var(--kartya);border:1px solid var(--vonal);border-radius:12px;padding:14px 16px;margin:10px 0}
+.lepes .fej{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.id{font:700 13px 'IBM Plex Mono',monospace;color:var(--halvany)}.szam{font-size:26px;color:var(--sarga)}
+.egyseg{font:700 15px 'IBM Plex Mono',monospace;color:var(--borostyan);margin-left:6px}
+.kepl{font:15px/1.5 'IBM Plex Mono',monospace;color:var(--feher);background:#0B1118;border-radius:8px;padding:8px 10px;margin-top:8px;overflow-x:auto;white-space:nowrap}
+.forras{font-size:14px;color:var(--halvany);margin-top:6px}.forras a{color:var(--borostyan)}
+.modell{border-style:dashed}.modell .id::after{content:"  · ASSUMPTION – change it";color:var(--borostyan)}
+pre{background:#0B1118;border:1px solid var(--vonal);border-radius:10px;padding:14px;overflow-x:auto;font:14px/1.5 'IBM Plex Mono',monospace}
+button{font:700 15px system-ui;background:var(--sarga);color:var(--bg);border:0;border-radius:8px;padding:10px 14px;margin:6px 0}
+.lab{color:var(--halvany);font-size:14px;margin-top:40px;border-top:1px solid var(--vonal);padding-top:14px}
+a.kartya{display:block;text-decoration:none;color:inherit;background:var(--kartya);border:1px solid var(--vonal);border-radius:12px;padding:14px 16px;margin:10px 0}
+</style></head><body><main>
+<span class='cimke'>FILE 005 · CHECK OUR MATH</span>
+<h1>390 kg of TNT&#x27;s Energy in Your Tank. Its Air Can Burn Just 7 Drops.</h1>
+<p class='kerdes'>Does a bullet make a car&#x27;s fuel tank explode, like in the movies?</p>
+<div class='valasz'>No. A full 50 L tank holds about 390 kg of TNT worth of energy, but the vapour above the fuel is about 5 times too rich to burn, and the oxygen inside could burn only about 7 drops of fuel. Energy is not an explosion.</div>
+<p><a class='kartya' href='https://youtu.be/D14r4Jr5gXI'>▶ Watch the video</a></p>
+<h2>Step by step</h2>
+<div class='lepes modell'><div class='fej'><span class='id'>F01</span><span><span class='szam'>50</span><span class='egyseg'>L</span></span></div><div>full fuel tank (typical car)</div>
+<div class='forras'>Source: model assumption</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F02</span><span><span class='szam'>32.36</span><span class='egyseg'>MJ/L</span></span></div><div>energy in gasoline (lower heating value, E0: 116,090 BTU/gal)</div>
+<div class='kepl'>116090 * 1055.056 / 3.785411784 / 1e6</div>
+<div class='forras'>Source: <a href='https://afdc.energy.gov/fuels/properties' rel='nofollow noopener'>US DOE Alternative Fuels Data Center – fuel properties</a></div></div>
+<div class='lepes'><div class='fej'><span class='id'>F03</span><span><span class='szam'>1,618</span><span class='egyseg'>MJ</span></span></div><div>energy in the full tank</div>
+<div class='kepl'>F03 = F01 * F02<br>= 50 * 32.36</div>
+<div class='forras'>Source: calculation</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F04</span><span><span class='szam'>4.184</span><span class='egyseg'>MJ/kg</span></span></div><div>TNT equivalent (NIST: 1 ton of TNT, energy equivalent = 4.184 GJ, i.e. 4.184 MJ per kg)</div>
+<div class='forras'>Source: <a href='https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9' rel='nofollow noopener'>NIST Guide to the SI (SP 811), Appendix B.9 – energy conversion factors</a></div></div>
+<div class='lepes'><div class='fej'><span class='id'>F05</span><span><span class='szam'>386.7</span><span class='egyseg'>kg TNT</span></span></div><div>tank energy as TNT</div>
+<div class='kepl'>F05 = F03 / F04<br>= 1,618 / 4.184</div>
+<div class='forras'>Source: calculation</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F06</span><span><span class='szam'>390</span><span class='egyseg'>kg TNT</span></span></div><div>rounded for the title</div>
+<div class='kepl'>F06 = round(F05, -1)<br>= round(386.7, -1)</div>
+<div class='forras'>Source: calculation</div></div>
+<div class='lepes modell'><div class='fej'><span class='id'>F07</span><span><span class='szam'>5</span><span class='egyseg'>L</span></span></div><div>vapour space above the fuel in a nearly full tank</div>
+<div class='forras'>Source: model assumption</div></div>
+<div class='lepes modell'><div class='fej'><span class='id'>F08</span><span><span class='szam'>24</span><span class='egyseg'>°C</span></span></div><div>fuel and air temperature</div>
+<div class='forras'>Source: model assumption</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F09</span><span><span class='szam'>38</span><span class='egyseg'>%</span></span></div><div>gasoline vapour in the tank&#x27;s air space</div>
+<div class='forras'>Source: <a href='https://www.epa.gov/air-emissions-factors-and-quantification/ap-42-compilation-air-emissions-factors-stationary-sources' rel='nofollow noopener'>US EPA AP-42 7.1 vapour-pressure correlation (summer gasoline)</a></div></div>
+<div class='lepes'><div class='fej'><span class='id'>F10</span><span><span class='szam'>7.6</span><span class='egyseg'>%</span></span></div><div>upper flammable limit of gasoline vapour – richer than this cannot burn</div>
+<div class='forras'>Source: <a href='https://www.cdc.gov/niosh/npg/npgd0299.html' rel='nofollow noopener'>NIOSH Pocket Guide – Gasoline</a></div></div>
+<div class='lepes'><div class='fej'><span class='id'>F11</span><span><span class='szam'>5</span><span class='egyseg'>×</span></span></div><div>how many times too rich the vapour is</div>
+<div class='kepl'>F11 = F09 / F10<br>= 38 / 7.6</div>
+<div class='forras'>Source: calculation</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F12</span><span><span class='szam'>0.252</span><span class='egyseg'>g</span></span></div><div>fuel the oxygen in the vapour space can burn (ideal gas, O₂ = 20.95 %, fuel CH₁.₈₇)</div>
+<div class='kepl'>F12 = 101325 * F07 / 1000 / (8.314462618 * (F08 + 273.15)) * 0.2095 * (1 - F09 / 100) / (1 + 1.87 / 4) * (12.011 + 1.008 * 1.87)<br>= 101325 * 5 / 1000 / (8.314462618 * (24 + 273.15)) * 0.2095 * (1 - 38 / 100) / (1 + 1.87 / 4) * (12.011 + 1.008 * 1.87)</div>
+<div class='forras'>Source: calculation (oxygen balance)</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F13</span><span><span class='szam'>0.745</span><span class='egyseg'>g/mL</span></span></div><div>gasoline density (EN 228: 0.720–0.775)</div>
+<div class='forras'>Source: EN 228 gasoline specification</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F14</span><span><span class='szam'>0.339</span><span class='egyseg'>mL</span></span></div><div>that fuel as liquid</div>
+<div class='kepl'>F14 = F12 / F13<br>= 0.252 / 0.745</div>
+<div class='forras'>Source: calculation</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F15</span><span><span class='szam'>0.05</span><span class='egyseg'>mL</span></span></div><div>one standard drop (20 drops per mL)</div>
+<div class='forras'>Source: standard pharmacopoeia drop</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F16</span><span><span class='szam'>6.77</span><span class='egyseg'>drops</span></span></div><div>fuel the air inside can burn, in drops</div>
+<div class='kepl'>F16 = F14 / F15<br>= 0.339 / 0.05</div>
+<div class='forras'>Source: calculation</div></div>
+<div class='lepes'><div class='fej'><span class='id'>F17</span><span><span class='szam'>7</span><span class='egyseg'>drops</span></span></div><div>rounded for the title</div>
+<div class='kepl'>F17 = round(F16)<br>= round(6.77)</div>
+<div class='forras'>Source: calculation</div></div>
+<p class='kerdes'>Model values for a typical car (50 L tank, 5 L of vapour space, 24 °C). Change the inputs and re-run the code: the conclusion holds across realistic tank sizes and temperatures.</p>
+<h2>Run it yourself</h2>
+<button onclick="navigator.clipboard.writeText(document.getElementById('kod').innerText);this.textContent='Copied ✓'">Copy the code</button>
+<pre id='kod'># Data Fact Lab – run it yourself (Python 3). Change any ASSUMPTION and re-run.
+
+F01 = 50  # full fuel tank (typical car) [L]  &lt;- ASSUMPTION
+F02 = 116090 * 1055.056 / 3.785411784 / 1e6  # energy in gasoline (lower heating value, E0: 116,090 BTU/gal) [MJ/L]
+F03 = F01 * F02  # energy in the full tank [MJ]
+F04 = 4.184  # TNT equivalent (NIST: 1 ton of TNT, energy equivalent = 4.184 GJ, i.e. 4.184 MJ per kg) [MJ/kg]
+F05 = F03 / F04  # tank energy as TNT [kg TNT]
+F06 = round(F05, -1)  # rounded for the title [kg TNT]
+F07 = 5  # vapour space above the fuel in a nearly full tank [L]  &lt;- ASSUMPTION
+F08 = 24  # fuel and air temperature [°C]  &lt;- ASSUMPTION
+F09 = 38  # gasoline vapour in the tank&#x27;s air space [%]
+F10 = 7.6  # upper flammable limit of gasoline vapour – richer than this cannot burn [%]
+F11 = F09 / F10  # how many times too rich the vapour is [×]
+F12 = 101325 * F07 / 1000 / (8.314462618 * (F08 + 273.15)) * 0.2095 * (1 - F09 / 100) / (1 + 1.87 / 4) * (12.011 + 1.008 * 1.87)  # fuel the oxygen in the vapour space can burn (ideal gas, O₂ = 20.95 %, fuel CH₁.₈₇) [g]
+F13 = 0.745  # gasoline density (EN 228: 0.720–0.775) [g/mL]
+F14 = F12 / F13  # that fuel as liquid [mL]
+F15 = 0.05  # one standard drop (20 drops per mL) [mL]
+F16 = F14 / F15  # fuel the air inside can burn, in drops [drops]
+F17 = round(F16)  # rounded for the title [drops]
+
+for name, value in [(&#x27;F01&#x27;, F01), (&#x27;F02&#x27;, F02), (&#x27;F03&#x27;, F03), (&#x27;F04&#x27;, F04), (&#x27;F05&#x27;, F05), (&#x27;F06&#x27;, F06), (&#x27;F07&#x27;, F07), (&#x27;F08&#x27;, F08), (&#x27;F09&#x27;, F09), (&#x27;F10&#x27;, F10), (&#x27;F11&#x27;, F11), (&#x27;F12&#x27;, F12), (&#x27;F13&#x27;, F13), (&#x27;F14&#x27;, F14), (&#x27;F15&#x27;, F15), (&#x27;F16&#x27;, F16), (&#x27;F17&#x27;, F17)]:
+    print(name, round(value, 3))</pre>
+<p class='lab'>Data Fact Lab · We do the math. A math teacher researches and calculates every number; the narration voice is synthetic. Found a mistake? Tell us in the comments – we correct it in public.</p>
+</main></body></html>
